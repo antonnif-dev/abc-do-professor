@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Planos - ABC do Professor</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header"></header>
+
+    <main>
+        <section id="planos-page">
+            <h2 class="section-title">Escolha o plano ideal para você</h2>
+            <div class="plans-container">
+                 <div class="plan-card monthly" data-plano-id="mensal">
+                    <h3>Plano Mensal</h3>
+                    <p class="price">R$30</p>
+                    <p class="description">10 atividades iniciais</p>
+                    <p class="details">+ 3 atividades por semana</p>
+                </div>
+                <div class="plan-card total" data-plano-id="total">
+                    <h3>Plano Total</h3>
+                    <p class="price">R$50</p>
+                    <p class="description">Acesso a todas as atividades já lançadas</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer"></footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // A lógica desta página é a mesma dos cards de plano da home.
+        // Reutilizamos a função global addToCart.
+        document.addEventListener('DOMContentLoaded', () => {
+             document.querySelectorAll('.plan-card').forEach(card => {
+                card.addEventListener('click', () => {
+                    const planoId = card.dataset.planoId;
+                    const user = JSON.parse(localStorage.getItem('abc_user'));
+                    
+                    if(!user) {
+                        alert("Faça seu cadastro ou login para comprar um plano.");
+                        window.location.href = 'index.html#login';
+                        return;
+                    }
+                    
+                    const planDetails = {
+                        mensal: { id: 'plano_mensal', nome: 'Plano Mensal', preco: 30.00, tipo: 'plano' },
+                        total: { id: 'plano_total', nome: 'Plano Total', preco: 50.00, tipo: 'plano' }
+                    };
+
+                    addToCart(planDetails[planoId]);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

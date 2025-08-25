@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nome": "Alfabetização Divertida",
+    "descricaoCurta": "Atividades lúdicas para o aprendizado das vogais e consoantes.",
+    "descricaoLonga": "Este pacote completo inclui jogos da memória, caça-palavras e exercícios de caligrafia para reforçar o processo de alfabetização de forma criativa e engajadora. Ideal para turmas do 1º ano.",
+    "imagemCapa": "/assets/images/capa.png",
+    "imagem1": "/assets/images/atividade_placeholder_1.png",
+    "imagem2": "/assets/images/atividade_placeholder_2.png",
+    "preco": 5.00,
+    "tags": [
+      "alfabetização",
+      "português",
+      "fundamental-i"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Matemática para Pequenos",
+    "descricaoCurta": "Introdução aos números e operações básicas de soma e subtração.",
+    "descricaoLonga": "Com estas atividades, os alunos aprenderão a contar, somar e subtrair utilizando elementos visuais e problemas do cotidiano. Perfeito para a educação infantil e início do fundamental.",
+    "imagemCapa": "/assets/images/atividade__matematica-para-pequenos/capa.jpg",
+    "imagem1": "/assets/images/atividade__matematica-para-pequenos/atividade1.jpg",
+    "imagem2": "/assets/images/atividade__matematica-para-pequenos/atividade2.jpg",
+    "preco": 5.00,
+    "tags": [
+      "matemática",
+      "infantil",
+      "fundamental-i"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Explorando a Natureza",
+    "descricaoCurta": "Atividades sobre fauna, flora e ciclos da natureza.",
+    "descricaoLonga": "Incentive a curiosidade científica com atividades que exploram o meio ambiente. Inclui desenhos para colorir, diagramas e pequenos projetos sobre o ciclo da água e a vida das plantas.",
+    "imagemCapa": "/assets/images/capa.png",
+    "imagem1": "/assets/images/atividade_placeholder_1.png",
+    "imagem2": "/assets/images/atividade_placeholder_2.png",
+    "preco": 5.00,
+    "tags": [
+      "ciências",
+      "natureza",
+      "fundamental-i"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Formas Geométricas",
+    "descricaoCurta": "Reconhecimento de formas geométricas no dia a dia.",
+    "descricaoLonga": "Uma coleção de atividades para ajudar as crianças a identificar quadrados, círculos, triângulos e outras formas em objetos do cotidiano. Estimula o raciocínio lógico e a percepção espacial.",
+    "imagemCapa": "/assets/images/capa.png",
+    "imagem1": "/assets/images/atividade_placeholder_1.png",
+    "imagem2": "/assets/images/atividade_placeholder_2.png",
+    "preco": 5.00,
+    "tags": [
+      "matemática",
+      "infantil",
+      "geometria"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Crescente e Decrescente",
+    "descricaoCurta": "Ensine com matemática simples noções de números crescentes e decrescentes",
+    "descricaoLonga": "Uma coleção de atividades para ajudar as crianças a identificar quadrados, círculos, triângulos e outras formas em objetos do cotidiano. Estimula o raciocínio lógico e a percepção espacial.",
+    "imagemCapa": "/assets/images/matematica/crescente-e-decrescente/1.png",
+    "imagem1": "/assets/images/matematica/crescente-e-decrescente/2.png",
+    "imagem2": "/assets/images/matematica/crescente-e-decrescente/3.png",
+    "preco": 5.00,
+    "tags": [
+      "matemática",
+      "infantil",
+      "geometria"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Dezenas e Dúzias",
+    "descricaoCurta": "Reconhecimento de formas geométricas no dia a dia.",
+    "descricaoLonga": "Uma coleção de atividades para ajudar as crianças a identificar quadrados, círculos, triângulos e outras formas em objetos do cotidiano. Estimula o raciocínio lógico e a percepção espacial.",
+    "imagemCapa": "/assets/images/matematica/dezenas-e-duzias/1.png",
+    "imagem1": "/assets/images/matematica/dezenas-e-duzias/2.png",
+    "imagem2": "/assets/images/matematica/dezenas-e-duzias/3.png",
+    "preco": 5.00,
+    "tags": [
+      "matemática",
+      "infantil",
+      "geometria"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Gráficos",
+    "descricaoCurta": "Reconhecimento de formas geométricas no dia a dia.",
+    "descricaoLonga": "Uma coleção de atividades para ajudar as crianças a identificar quadrados, círculos, triângulos e outras formas em objetos do cotidiano. Estimula o raciocínio lógico e a percepção espacial.",
+    "imagemCapa": "/assets/images/matematica/graficos/1.png",
+    "imagem1": "/assets/images/matematica/graficos/2.png",
+    "imagem2": "/assets/images/matematica/graficos/3.png",
+    "preco": 5.00,
+    "tags": [
+      "matemática",
+      "infantil",
+      "geometria"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Gêneros Textuais",
+    "descricaoCurta": "Reconhecimento de formas geométricas no dia a dia.",
+    "descricaoLonga": "Uma coleção de atividades para ajudar as crianças a identificar quadrados, círculos, triângulos e outras formas em objetos do cotidiano. Estimula o raciocínio lógico e a percepção espacial.",
+    "imagemCapa": "/assets/images/portugues/generos-textuais/1.png",
+    "imagem1": "/assets/images/portugues/generos-textuais/2.png",
+    "imagem2": "/assets/images/portugues/generos-textuais/3.png",
+    "preco": 5.00,
+    "tags": [
+      "português",
+      "infantil",
+      "geometria"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todas as Atividades - ABC do Professor</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header"></header>
+
+    <main>
+        <section id="atividades-page">
+            <h2 class="section-title">Encontre atividades por categoria</h2>
+            <div id="category-list" class="category-buttons"></div>
+            <div class="activities-grid" id="atividades-grid"></div>
+        </section>
+    </main>
+    
+    <div class="modal-overlay" id="activity-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <button class="modal-close" id="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer class="main-footer"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/atividades.js"></script>
+</body>
+</html>

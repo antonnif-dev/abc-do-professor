@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC do Professor - Atividades Pedagógicas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="main-header"></header>
+
+    <main>
+        <section id="destaques">
+            <h2 class="section-title">Atividades em Destaque</h2>
+            <div class="projetosCarousel">
+                <div class="projetosCarousel__track" id="destaques-track">
+                </div>
+            </div>
+        </section>
+
+        <section id="login">
+            <img class="login__mascote" src="/assets/images/mascote.png" alt="mascote">
+            <h2 class="section-title">Faça seu cadastro e adquira nossas atividades</h2>
+            <div class="auth-toggle-buttons">
+                <button id="show-login-btn" class="active">Entrar</button>
+                <button id="show-register-btn">Cadastrar</button>
+            </div>
+            <form id="login-form" class="auth-form active">
+                <input type="text" id="login-usuario" placeholder="Usuário" required>
+                <input type="password" id="login-senha" placeholder="Senha" required>
+                <button type="submit">Entrar</button>
+            </form>
+            <form id="register-form" class="auth-form">
+                <input type="text" id="register-nome" placeholder="Nome Completo" required>
+                <input type="text" id="register-doc" placeholder="CPF ou CNPJ" required>
+                <input type="text" id="register-usuario" placeholder="Crie um Usuário" required>
+                <input type="password" id="register-senha" placeholder="Crie uma Senha" required>
+                <button type="submit">Cadastrar e Entrar</button>
+            </form>
+        </section>
+
+        <section id="planos-home">
+            <h2 class="section-title">Faça parte do clube de membros</h2>
+            <div class="plans-container">
+                <div class="plan-card monthly" data-plano-id="mensal">
+                    <h2>Plano Mensal</h2>
+                    <p class="price">R$30</p>
+                    <p class="description">Acesso a todas as atividades</p>
+                    <p class="details">+ 2 atividades por semana</p>
+                </div>
+            </div>
+        </section>
+<!--
+        <section id="todas-atividades">
+            <h2 class="section-title">Conheça todas as nossas atividades</h2>
+            <input type="text" id="tag-filter" placeholder="Digite uma tag para filtrar (ex: matemática, português)">
+            <div class="activities-grid" id="todas-atividades-grid"></div>
+        </section>
+-->
+
+        <section id="porque-comprar">
+            <h2 class="section-title">Por que comprar na ABC do Professor?</h2>
+            <div class="plan-card monthly" data-plano-id="mensal">
+                <h3>Otimização do Tempo: Mais Foco no Aluno, Menos na Preparação</h3>
+                <p>O tempo é o recurso mais escasso e valioso para um professor. Sua plataforma resolve essa dor de forma direta.</p>
+            </div>
+            <div class="plan-card monthly" data-plano-id="mensal">
+                <h3>Qualidade Pedagógica e Alinhamento Curricular</h3>
+                <p>Professores não buscam apenas qualquer atividade, mas sim materiais que gerem resultados de aprendizagem e que estejam em conformidade com as diretrizes educacionais.</p>
+            </div>
+            <div class="plan-card monthly" data-plano-id="mensal">
+                <h3>Acesso Imediato e Flexibilidade</h3>
+                <p>A natureza digital do produto é uma vantagem fundamental que oferece conveniência e adaptabilidade.</p>
+            </div>
+            <div class="plan-card monthly" data-plano-id="mensal">
+                <h3>Custo-Benefício e Variedade</h3>
+                <p>A plataforma oferece uma solução economicamente inteligente, especialmente através dos planos de assinatura.</p>
+            </div>
+            <div class="plan-card monthly" data-plano-id="mensal">
+                <h3>Engajamento e Aprendizagem Lúdica</h3>
+                <p>O fator "diversão" é um catalisador poderoso para a aprendizagem, especialmente nas séries iniciais.</p>
+            </div>
+        </section>
+
+        <section id="depoimentos">
+            <h2 class="section-title">Depoimentos de Clientes</h2>
+            <div id="depoimentos-container"></div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="activity-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title"></h2>
+                <button class="modal-close" id="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer class="main-footer"></footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
